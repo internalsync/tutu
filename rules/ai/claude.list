@@ -1,18 +1,44 @@
 # cursor
 DOMAIN-SUFFIX,cursor.sh
 
-# claude
+# claude - 核心业务
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,amplitude.com
-DOMAIN-SUFFIX,stripe.com
+
+# claude - MCP
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+
+# claude - CDN
 DOMAIN,servd-anthropic-website.b-cdn.net
-DOMAIN,cdn.usefathom.com
+DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,anthropic-com.ghost.io
+
+# claude - 认证及人机验证
+DOMAIN,anthropic.auth0.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN,challenges.cloudflare.com
+
+# claude - KYC 身份验证
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com
+
+# claude - 支付及风控
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,siftscience.com
+
+# claude - 在线客服
 DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercom-messenger.com
+
+# claude - 监控及埋点统计
+DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,browser-intake-us1-datadoghq.com
 DOMAIN-SUFFIX,browser-intake-us2-datadoghq.com
@@ -20,3 +46,28 @@ DOMAIN-SUFFIX,browser-intake-us3-datadoghq.com
 DOMAIN-SUFFIX,browser-intake-us4-datadoghq.com
 DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 DOMAIN-SUFFIX,browser-intake-us6-datadoghq.com
+DOMAIN,us.sentry.io
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN,cdn.usefathom.com
+
+# claude - 消息推送
+DOMAIN,fcmtoken.googleapis.com
+
+# claude - 品牌关联及预留域名（可选）
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,chatbotclaude.com
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudestudio.com
+
+# claude - IPv4
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR,153.61.208.0/20,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
+
+# claude - IPv6
+IP-CIDR6,2607:6bc0::/48,no-resolve
