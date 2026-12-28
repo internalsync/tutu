@@ -2,7 +2,6 @@
 DOMAIN-SUFFIX,coinmarketcap.com
 DOMAIN-SUFFIX,coingecko.com
 DOMAIN-SUFFIX,cryptopotato.com
-DOMAIN-SUFFIX,binance.cloud
 DOMAIN-SUFFIX,cryptobriefing.com
 DOMAIN-SUFFIX,ambcrypto.com
 DOMAIN-SUFFIX,appcenter.ms
@@ -37,12 +36,8 @@ DOMAIN-SUFFIX,ocsp.pki.goog
 DOMAIN-SUFFIX,coinglass.com
 DOMAIN-SUFFIX,coinglasscdn.com
 
-# tradingview
-DOMAIN-SUFFIX,tradingview.com
-
 # kraken
 DOMAIN-SUFFIX, smooch.io
-DOMAIN-SUFFIX, windows.net
 DOMAIN-SUFFIX, sardine.ai
 DOMAIN-SUFFIX, kraken.com
 DOMAIN-SUFFIX, launchdarkly.com
@@ -56,7 +51,7 @@ DOMAIN-SUFFIX, ifastgb.com
 
 # wise
 DOMAIN-SUFFIX, wise.com
-DOMIAN-SUFFIX, singular.net
+DOMAIN-SUFFIX, singular.net
 DOMAIN-SUFFIX, braze.eu
 
 # IKBR

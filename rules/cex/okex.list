@@ -1,5 +1,4 @@
 # okex config
-DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,ronghub.com
 DOMAIN-SUFFIX,qiyukf.com
 DOMAIN-SUFFIX,dutils.com
@@ -13,7 +12,6 @@ DOMAIN-SUFFIX,oklink.com
 DOMAIN-SUFFIX,yun-app.net
 DOMAIN-SUFFIX,wpcomstaging.com
 DOMAIN-SUFFIX,wp.com
-DOMAIN-SUFFIX,wordpress.com
 DOMAIN-SUFFIX,cloudfront.net
 DOMAIN-SUFFIX,coinall.ltd
 DOMAIN-SUFFIX,ipip.net
